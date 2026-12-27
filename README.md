@@ -3,6 +3,8 @@
 <a href="https://glama.ai/mcp/servers/autoposterai/mcp"><img width="380" height="200" src="https://glama.ai/mcp/servers/autoposterai/mcp/badges/card.svg" alt="Auto Poster AI MCP server" /></a>
 
 [![AllMCPs Verified](https://allmcps.com/api/badge/auto-poster-ai)](https://allmcps.com/mcp/auto-poster-ai?verify=1f7e9a2a-456c-4d1c-8121-5c50e294fa97)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-autoposterai-mcp-1ea85de6/badge.svg)](https://www.tensorblock.co/mcp/servers/github-autoposterai-mcp-1ea85de6)
+
 
 Official Model Context Protocol (MCP) server for [Auto Poster AI](https://autoposter.ai) — the automated social media publishing platform for X, LinkedIn, Instagram, TikTok, YouTube, Pinterest, Threads, Facebook, and Bluesky.
 
